@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FESTY GC · Billetterie 2026</title>
+
+<!-- ========== FAVICON ========== -->
+<link rel="icon" type="image/jpeg" sizes="32x32" href="image1.png">
+<link rel="icon" type="image/jpeg" sizes="16x16" href="image1.png">
+<link rel="apple-touch-icon" sizes="180x180" href="image1.png">
+<link rel="shortcut icon" href="image1.png">
+
+<!-- ========== OPEN GRAPH ========== -->
+<meta property="og:title" content="FESTY GC 2026 · Le rendez-vous des étudiants en Génie Civil">
+<meta property="og:description" content="23 Mai 2026 au Restaurant Le Modon, Lokossa · Talk-Show, Concours d'Éloquence, DJ & Soirée dansante, Buffet gratuit · Pass unique 3.000 FCFA">
+<meta property="og:image" content="image2.jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:type" content="image2/jpeg">
+<meta property="og:url" content="https://festygc0.github.io/tickets/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="FESTY GC">
+<meta property="og:locale" content="fr_FR">
+
+<!-- ========== TWITTER CARD ========== -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="FESTY GC 2026 · Le rendez-vous des étudiants en Génie Civil">
+<meta name="twitter:description" content="23 Mai 2026 au Restaurant Le Modon, Lokossa · Talk-Show, Concours d'Éloquence, DJ & Soirée dansante, Buffet gratuit · Pass unique 3.000 FCFA">
+<meta name="twitter:image" content="image2.jpeg">
+
+<!-- Polices Google -->
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,600;0,9..40,700&display=swap" rel="stylesheet">
+<!-- Icônes Font Awesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<!-- CSS local -->
+<link rel="stylesheet" href="style.css">
+
+<!-- Bibliothèques -->
+<script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+<script src="https://cdn.fedapay.com/checkout.js?v=1.1"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/jsbarcode@3.11.5/dist/JsBarcode.all.min.js"></script>
+</head>
+<body>
+
+<!-- ========== PAGE DE PRÉSENTATION ========== -->
+<div class="presentation-page" id="presentationPage">
+<nav class="nav-bar">
+<a href="#" class="nav-logo">FESTY<span>GC</span></a>
+<button class="nav-cta" id="openBilletterieBtn">
+<i class="fas fa-ticket-alt"></i> Obtenir mon pass
+</button>
+</nav>
+
+<section class="hero-section">
+<div class="hero-badge"><i class="fas fa-calendar-check"></i> 23 Mai 2026 · Lokossa</div>
+<h1 class="hero-title">FESTY <span>GC</span></h1>
+<p class="hero-subtitle">Le rendez-vous des étudiants en Génie Civil</p>
+<div class="hero-meta">
+<div class="hero-meta-item"><i class="fas fa-map-marker-alt"></i> Restaurant Le Modon, Lokossa</div>
+<div class="hero-meta-item"><i class="fas fa-clock"></i> 19h00 · Début 20h00</div>
+<div class="hero-meta-item"><i class="fas fa-music"></i> DJ & Soirée dansante</div>
+</div>
+</section>
+
+<div class="infinite-scroll-container" id="scrollContainer">
+<div class="infinite-scroll-track" id="scrollTrack"></div>
+</div>
+
+<div class="hero-cta-wrap">
+<button class="hero-cta-large" id="openBilletterieBtnBottom">
+<i class="fas fa-ticket-alt"></i> Obtenir mon pass · 3000 FCFA
+</button>
+<span class="hero-cta-sub"><i class="fas fa-shield-halved"></i> Paiement sécurisé · Ticket envoyé par email</span>
+</div>
+
+<section class="content-section">
+<p class="hero-description">
+Le FESTY GC rassemble chaque année tous les étudiants en génie civil de l'<strong>INSTI</strong>.
+Sa thématique : <strong>renforcer les liens</strong> entre étudiants, <strong>favoriser le partage de compétences</strong>,
+et créer des <strong>opportunités d'emploi et de stage</strong>.
+</p>
+
+<h2 class="section-title">Pourquoi <span>participer</span> ?</h2>
+<div class="section-underline"></div>
+<div class="features-grid">
+<div class="feature-card"><div class="feature-icon"><i class="fas fa-handshake"></i></div><h3>Réseautage</h3><p>Rencontrez des aînés qui partageront leurs parcours et expériences.</p></div>
+<div class="feature-card"><div class="feature-icon"><i class="fas fa-lightbulb"></i></div><h3>Partage de compétences</h3><p>Échangez sur les techniques et innovations en génie civil.</p></div>
+<div class="feature-card"><div class="feature-icon"><i class="fas fa-graduation-cap"></i></div><h3>Opportunités</h3><p>Découvrez des offres de stage et d'emploi.</p></div>
+<div class="feature-card"><div class="feature-icon"><i class="fas fa-glass-cheers"></i></div><h3>Ambiance & Détente</h3><p>Buffet gratuit, DJ et soirée jusqu'à 03h00 !</p></div>
+</div>
+
+<h2 class="section-title">Programme de la <span>soirée</span></h2>
+<div class="section-underline"></div>
+<div class="timeline">
+<div class="timeline-item"><span class="timeline-time">19H00</span><h4>Accueil & Installation</h4><p>Réception au Restaurant Le Modon.</p></div>
+<div class="timeline-item"><span class="timeline-time">20H00</span><h4>Talk-Show Interactif</h4><p>Aînés et étudiants partagent leurs parcours.</p></div>
+<div class="timeline-item"><span class="timeline-time">21H30</span><h4>Concours d'Éloquence</h4><p>Démontrez votre art oratoire !</p></div>
+<div class="timeline-item"><span class="timeline-time">23H00</span><h4>Soirée DJ & Buffet</h4><p>Danse et buffet jusqu'à 00h00 !</p></div>
+</div>
+</section>
+
+<section class="cta-final-section">
+<p class="cta-description">Prêt à vivre cette expérience unique ? Rejoignez-nous !</p>
+<button class="cta-final-btn" id="openBilletterieBtnFinal">
+<i class="fas fa-ticket-alt"></i> Obtenir mon pass · 3000 FCFA
+</button>
+</section>
+
+<div class="page-footer">FESTY GC 2026 · Événement étudiant · INSTI Lokossa</div>
+</div>
+
+<!-- ========== RIDEAU ========== -->
+<div class="theater-curtain" id="theaterCurtain">
+<div class="curtain-backdrop"></div>
+<div class="curtain-rod"></div>
+<div class="curtain-left" id="curtainLeft"></div>
+<div class="curtain-right" id="curtainRight"></div>
+<div class="curtain-logo">FESTY <span>GC</span></div>
+</div>
+
+<!-- ========== BILLETTERIE ========== -->
+<div class="billetterie-page" id="billetteriePage">
+<div class="page-wrap">
+<div class="site-header">
+<a href="#" class="site-logo" id="backToPresentation">FESTY<span>GC</span></a>
+<div class="site-badge">Billetterie Officielle</div>
+<button class="back-btn" id="backToPresentationBtn"><i class="fas fa-arrow-left"></i> Retour</button>
+</div>
+<div class="main-card">
+<div class="panel-left">
+<div class="event-year">EDITION 2026</div>
+<div class="event-title">LOKOSSA</div>
+<div class="event-subtitle">FESTY GC</div>
+<div class="event-meta">
+<div class="event-meta-item"><i class="fas fa-calendar-alt"></i><span>23 Mai 2026</span></div>
+<div class="event-meta-item"><i class="fas fa-clock"></i><span>19h00 – 00h00</span></div>
+<div class="event-meta-item"><i class="fas fa-map-marker-alt"></i><span>Restaurant Le Modon</span></div>
+<div class="event-meta-item"><i class="fas fa-music"></i><span>Salle DJ & Buffet</span></div>
+<div class="event-meta-item"><i class="fas fa-microphone"></i><span>Concours d'éloquence</span></div>
+</div>
+<div class="price-block"><div class="price-label">Prix d'entrée</div><div class="price-amount">3000 <span>FCFA</span></div></div>
+</div>
+<div class="panel-right">
+<div id="stepForm" class="step">
+<div class="step-header"><div class="step-label">Étape 1/2 · Identité</div><div class="step-title">Votre Pass</div></div>
+<div class="form-field"><label for="fullName">Nom complet</label><input type="text" id="fullName" placeholder="Ex : DOSSA John"></div>
+<div class="form-field"><label for="emailAddress">Adresse email</label><input type="email" id="emailAddress" placeholder="vous@exemple.com"></div>
+<button id="validateInfoBtn" class="btn btn-gold"><i class="fas fa-arrow-right"></i> Continuer</button>
+<div class="security-row">
+<div class="security-badge"><i class="fas fa-circle-check"></i> Paiement sécurisé</div>
+<div class="security-badge"><i class="fas fa-circle-check"></i> Ticket unique</div>
+<div class="security-badge"><i class="fas fa-circle-check"></i> Reçu par email</div>
+</div>
+</div>
+<div id="stepPayment" class="step hidden">
+<div class="step-header"><div class="step-label">Étape 2/2 · Paiement</div><div class="step-title">Confirmer</div></div>
+<div class="pay-info-box">
+<div class="row"><span class="label">Participant</span><span class="value" id="displayUserName">—</span></div>
+<div class="row"><span class="label">Événement</span><span class="value">FESTY GC 2026</span></div>
+<div class="row"><span class="label">Date</span><span class="value">23 Mai 2026 · 19h00</span></div>
+<div class="row"><span class="label">Lieu</span><span class="value">Restaurant Le Modon</span></div>
+<div class="row"><span class="label">Animation</span><span class="value">DJ & Buffet</span></div>
+<div class="row"><span class="label">Concours</span><span class="value" style="color:#2ECC71;">Éloquence</span></div>
+<div class="divider"></div>
+<div class="row"><span class="total-label">Total</span><span class="total-value">3000 FCFA</span></div>
+</div>
+<button id="payNowBtn" class="btn btn-green"><i class="fas fa-lock"></i> Payer 3000 FCFA</button>
+<button id="backToFormBtn" class="btn btn-ghost"><i class="fas fa-chevron-left"></i> Modifier</button>
+</div>
+<div id="stepTicket" class="step hidden">
+<div class="step-header"><div class="step-label">Paiement confirmé</div><div class="step-title">Votre Ticket</div></div>
+<div class="ticket-outer" id="ticketOuter">
+<div class="ticket-real" id="ticketContainer">
+<div class="ticket-left">
+<div class="ticket-title">FESTY GC 2026</div>
+<div class="ticket-subtitle">ENTRÉE UNIQUE · OFFICIEL</div>
+<div class="ticket-holder" id="ticketHolderName">NOM</div>
+<div class="ticket-info-grid">
+<div>Email <strong id="ticketEmail">—</strong></div>
+<div>Date <strong>23 Mai 2026</strong></div>
+<div>Heure <strong>19h00</strong></div>
+<div>Lieu <strong>Restaurant Le Modon</strong></div>
+<div>Tarif <strong>3000 FCFA</strong></div>
+<div>Animation <strong>DJ & Buffet</strong></div>
+<div>Concours <strong style="color:#2ECC71;">Éloquence</strong></div>
+</div>
+<div class="ticket-footer">Présentez ce ticket à l'entrée</div>
+</div>
+<div class="ticket-right">
+<span class="ticket-barcode-label">CODE</span>
+<canvas id="barcodeCanvas"></canvas>
+</div>
+</div>
+</div>
+<div class="ticket-action-row">
+<button id="downloadPdfAction" class="btn-outline-gold"><i class="fas fa-file-pdf"></i> PDF</button>
+<button id="downloadImgAction" class="btn-outline-gold"><i class="fas fa-image"></i> Image</button>
+</div>
+<div class="success-note" id="successNote"><i class="fas fa-circle-check"></i> Ticket généré et envoyé.</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+
+<!-- ========== CHATBOT ========== -->
+<div class="chatbot-container" id="chatbotContainer">
+<div class="chatbot-toggle" id="chatbotToggle">
+<i class="fas fa-comment-dots"></i>
+</div>
+<div class="chatbot-window" id="chatbotWindow">
+<div class="chatbot-header">
+<i class="fas fa-robot"></i> Assistant FESTY GC
+</div>
+<div class="chatbot-messages" id="chatbotMessages">
+<div class="chatbot-msg bot">👋 Bonjour ! Je suis l'assistant FESTY GC. Comment puis-je vous aider ?</div>
+</div>
+<div class="chatbot-suggestions">
+<span class="chatbot-suggestion" data-msg="Je n'arrive pas à télécharger mon ticket">📥 Téléchargement</span>
+<span class="chatbot-suggestion" data-msg="Je ne reçois pas de mail">📧 Email</span>
+<span class="chatbot-suggestion" data-msg="Paiement refusé">💳 Paiement</span>
+<span class="chatbot-suggestion" data-msg="Comment ça se passe ?">❓ Infos</span>
+</div>
+<div class="chatbot-input-area">
+<input type="text" id="chatbotInput" placeholder="Votre question...">
+<button id="chatbotSend"><i class="fas fa-paper-plane"></i></button>
+</div>
+</div>
+</div>
+
+<div id="loadingOverlay" class="loading-overlay hidden">
+<div class="loading-spinner"></div>
+<div class="loading-text">Vérification en cours...</div>
+<div class="loading-progress"><div class="loading-progress-bar"></div></div>
+</div>
+
+<!-- JS local -->
+<script src="script.js"></script>
+</body>
+</html>
